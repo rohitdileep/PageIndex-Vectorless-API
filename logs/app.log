@@ -1,0 +1,31 @@
+2026-05-27 16:19:12,218 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-27 16:19:12,240 - INFO - Search result for query 'what are the general information mentioned for people with disabilities ? ': {
+    "node_list": ["0002", "0008", "0009"]
+}
+2026-05-27 16:19:19,338 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-27 16:19:19,346 - INFO - Answer for query 'what are the general information mentioned for people with disabilities ? ': The general information mentioned for people with disabilities includes the following key points:
+
+1. **Commitment to Compliance**: Pierpont Community & Technical College is committed to complying with the Americans with Disabilities Act (ADA) and other relevant legislation to provide equal employment opportunities for individuals with disabilities.
+
+2. **Non-Discrimination Policy**: The college prohibits discrimination based on disability in all employment practices, including hiring, advancement, and compensation.
+
+3. **Reasonable Accommodations**: The college will make reasonable accommodations for qualified applicants or employees with known physical or mental limitations, unless it causes undue hardship on business operations.
+
+4. **Confidentiality of Medical Information**: Medical information regarding an applicant or employee must be kept separate from personnel records and can only be shared under specific circumstances.
+
+5. **Direct Threat Consideration**: Individuals who pose a direct threat to health or safety may not be hired, and current employees posing such a threat may be placed on leave until a decision is made regarding their employment.
+
+6. **Definitions of Key Terms**: The policy defines important terms such as "disability," "reasonable accommodation," "undue hardship," and "qualified individual," providing clarity on what constitutes a disability and the obligations of the employer.
+
+7. **Contact for Accommodation Requests**: Employees needing accommodations are encouraged to contact Human Resources to discuss their needs and potential options. 
+
+Overall, the policy emphasizes the college's commitment to inclusivity and support for employees with disabilities while outlining the procedures and definitions relevant to this commitment.
+2026-05-27 16:19:19,440 - INFO - Answer generated and stored for session ID: 001
+2026-05-27 16:19:46,009 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-27 16:19:46,011 - INFO - Search result for query 'Any general information mentioned for people with disabilities ? ': {
+    "node_list": ["0002", "0008", "0009"]
+}
+2026-05-27 16:19:47,862 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-27 16:19:47,869 - INFO - Answer for query 'Any general information mentioned for people with disabilities ? ': Pierpont Community & Technical College is committed to complying with the Americans with Disabilities Act (ADA) and other relevant legislation to ensure equal employment opportunities for individuals with disabilities. The college prohibits discrimination based on disability in all employment practices and will provide reasonable accommodations for qualified applicants and employees, unless it causes undue hardship. Employees needing accommodations should contact Human Resources to discuss their needs. The policy outlines definitions of disability, major life activities, reasonable accommodations, and the process for requesting accommodations.
+2026-05-27 16:19:47,874 - INFO - Answer generated and stored for session ID: 002
+2026-05-27 16:21:03,131 - INFO - Answer generated and stored for session ID: 003
